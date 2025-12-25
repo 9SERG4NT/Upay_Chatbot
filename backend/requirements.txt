@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+firebase-admin
+langchain
+langchain-community
+chromadb
+python-dotenv
+google-generativeai
+langchain-google-genai
+langchain-openai
+openai
+pydantic
+langchain-openai
